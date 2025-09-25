@@ -1,2 +1,13 @@
-# Exploring-Pre-formatted-Text-in-HTML
-Develop a deeper understanding of HTML elements, focusing on the use of pre-formatted text and its practical applications in web design.
+# **HTML Escape Characters Cheat Sheet**
+
+| Character | Escape Code | Description   |
+| --------- | ----------- | ------------- |
+| `<`       | `&lt;`      | Less than     |
+| `>`       | `&gt;`      | Greater than  |
+| `&`       | `&amp;`     | Ampersand     |
+| `"`       | `&quot;`    | Double quote  |
+| `'`       | `&apos;`    | Single quote  |
+| `/`       | `&#47;`     | Forward slash |
+| `=`       | `&#61;`     | Equals sign   |
+
+**I really love the Format Document feature.**
